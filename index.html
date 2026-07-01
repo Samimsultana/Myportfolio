@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Samim Sultana — Frontend Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="nav-logo">Samim<span>.</span></div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="mailto:samim27032003@email.com" class="nav-cta">Hire Me</a>
+  <div class="nav-hamburger" id="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-orb orb1" id="orb1"></div>
+  <div class="hero-orb orb2"></div>
+  <div class="hero-orb orb3"></div>
+
+  <div class="hero-content">
+    <div class="hero-tag">Available for Opportunities</div>
+    <h1 class="hero-name">
+      Samim<br><span class="accent">Sultana</span>
+    </h1>
+    <p class="hero-title">Frontend Developer &amp; AI Enthusiast</p>
+    <p class="hero-desc">Building digital experiences that matter — from responsive web apps to intelligent AI-powered systems. Passionate about clean UI, cybersecurity, and meaningful tech.</p>
+    <div class="hero-btns">
+      <a href="#projects" class="btn-primary">View My Work</a>
+      <a href="#contact" class="btn-outline">Get in Touch</a>
+    </div>
+    <div class="hero-stats">
+      <div>
+        <div class="stat-num">18<span>+</span></div>
+        <div class="stat-label">Certifications</div>
+      </div>
+      <div>
+        <div class="stat-num">4<span>+</span></div>
+        <div class="stat-label">Projects Built</div>
+      </div>
+      <div>
+        <div class="stat-num">5<span>+</span></div>
+        <div class="stat-label">Hackathons</div>
+      </div>
+      <div>
+        <div class="stat-num">1<span>×</span></div>
+        <div class="stat-label">Internship</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="reveal">
+    <span class="section-eyebrow">Who I Am</span>
+    <h2 class="section-title">About Me</h2>
+    <div class="section-divider"></div>
+  </div>
+  <div class="about-grid">
+    <div class="reveal-left">
+      <div class="about-portrait">
+        <img src="Myphoto.jpg" alt="Profile">
+        <span class="portrait-initials"></span>
+        <div class="about-badge">
+          <span class="badge-num">2026</span>
+          <span class="badge-text">B.Tech Graduate</span>
+        </div>
+      </div>
+    </div>
+    <div class="about-text reveal-right">
+      <p>I'm a Computer Science Engineering graduate from Assam Downtown University, with a deep passion for frontend development, cloud technologies, and AI-powered systems. Based in Assam, India, I thrive at the intersection of elegant design and functional code.</p>
+      <p>From building Amazon and Flipkart clones to developing an explainable AI phishing detection system, I love tackling real-world problems with tech. My diverse certifications across AWS, Google, IBM, Microsoft, and Meta reflect my commitment to continuous learning.</p>
+      <p>Outside of code, I'm fascinated by human psychology, enjoy content creation, and love cooking — all interests that sharpen my empathy and creativity as a developer.</p>
+      <div class="about-pills">
+        <span class="pill">📍 Assam, India</span>
+        <span class="pill">🎓 B.Tech CSE</span>
+        <span class="pill">☁️ Cloud Enthusiast</span>
+        <span class="pill">🔒 Cybersecurity</span>
+        <span class="pill">🤖 AI / ML</span>
+        <span class="pill">💜 Open to Work</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="reveal" style="text-align:center; max-width:600px; margin:0 auto;">
+    <span class="section-eyebrow">What I Know</span>
+    <h2 class="section-title">Technical Skills</h2>
+    <p class="section-sub" style="margin:0 auto;">A curated mix of languages, tools, and concepts I work with regularly.</p>
+    <div class="section-divider" style="margin:1rem auto;"></div>
+  </div>
+  <div class="skills-grid">
+    <div class="skill-card reveal" data-delay="0">
+      <div class="skill-icon">🌐</div>
+      <div class="skill-name">HTML &amp; CSS</div>
+      <div class="skill-desc">Semantic markup, responsive layouts, Flexbox &amp; Grid, animations</div>
+      <div class="skill-bar"><div class="skill-fill" data-width="92"></div></div>
+    </div>
+    <div class="skill-card reveal" data-delay="60">
+      <div class="skill-icon">⚡</div>
+      <div class="skill-name">JavaScript</div>
+      <div class="skill-desc">DOM manipulation, event handling, functional programming concepts</div>
+      <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+    </div>
+    <div class="skill-card reveal" data-delay="120">
+      <div class="skill-icon">🐍</div>
+      <div class="skill-name">Python</div>
+      <div class="skill-desc">Data science, AI/ML integration, Streamlit app development</div>
+      <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+    </div>
+    <div class="skill-card reveal" data-delay="180">
+      <div class="skill-icon">☁️</div>
+      <div class="skill-name">Cloud Computing</div>
+      <div class="skill-desc">AWS EC2, Azure, IBM Cloud — fundamentals to practitioner level</div>
+      <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+    </div>
+    <div class="skill-card reveal" data-delay="240">
+      <div class="skill-icon">🔒</div>
+      <div class="skill-name">Cybersecurity</div>
+      <div class="skill-desc">Phishing detection, security fundamentals, privacy principles</div>
+      <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+    </div>
+    <div class="skill-card reveal" data-delay="300">
+      <div class="skill-icon">🗄️</div>
+      <div class="skill-name">SQL &amp; Databases</div>
+      <div class="skill-desc">Relational databases, structured queries, data modeling</div>
+      <div class="skill-bar"><div class="skill-fill" data-width="65"></div></div>
+    </div>
+    <div class="skill-card reveal" data-delay="360">
+      <div class="skill-icon">☕</div>
+      <div class="skill-name">Java</div>
+      <div class="skill-desc">Object-oriented programming, core Java concepts and patterns</div>
+      <div class="skill-bar"><div class="skill-fill" data-width="60"></div></div>
+    </div>
+    <div class="skill-card reveal" data-delay="420">
+      <div class="skill-icon">🧠</div>
+      <div class="skill-name">Generative AI</div>
+      <div class="skill-desc">Prompt engineering, AI-assisted development, XAI techniques</div>
+      <div class="skill-bar"><div class="skill-fill" data-width="72"></div></div>
+    </div>
+    <div class="skill-card reveal" data-delay="480">
+      <div class="skill-icon">🔧</div>
+      <div class="skill-name">Dev Tools</div>
+      <div class="skill-desc">VS Code, Android Studio, Git, GitHub version control</div>
+      <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="reveal">
+    <span class="section-eyebrow">Work History</span>
+    <h2 class="section-title">Experience</h2>
+    <div class="section-divider"></div>
+  </div>
+  <div class="timeline">
+    <div class="timeline-item reveal">
+      <div class="timeline-dot"></div>
+      <div class="timeline-meta">
+        <span class="timeline-role">Web Developer Intern</span>
+        <span class="timeline-company">@ Clinchlogic Technologies</span>
+        <span class="timeline-date">Feb 2026 – Mar 2026</span>
+      </div>
+      <p class="timeline-desc">Contributed to real-world web development projects in a professional environment. Applied front-end skills in HTML, CSS, and JavaScript to build and refine web interfaces. Gained hands-on experience with industry workflows, collaborative development, and delivering production-ready code under professional guidance.</p>
+    </div>
+    <div class="timeline-item reveal">
+      <div class="timeline-dot"></div>
+      <div class="timeline-meta">
+        <span class="timeline-role">Student Townhall Lead</span>
+        <span class="timeline-company">@ iNurture · ADTU</span>
+        <span class="timeline-date">2023</span>
+      </div>
+      <p class="timeline-desc">Led the first-ever Student Townhall Discussion '23 at Assam Downtown University in collaboration with iNurture. Demonstrated leadership, communication, and event facilitation skills in front of a large student audience.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="reveal" style="text-align:center; max-width:600px; margin:0 auto;">
+    <span class="section-eyebrow">What I've Built</span>
+    <h2 class="section-title">Projects</h2>
+    <div class="section-divider" style="margin:1rem auto;"></div>
+  </div>
+  <div class="projects-grid">
+    <div class="project-card project-featured reveal">
+      <div class="project-num">01 · Featured</div>
+      <div class="project-title">X-PhishGuard — AI Phishing Detector</div>
+      <div class="project-desc">An intelligent phishing email detection system powered by Python and Streamlit. Integrated Explainable AI (XAI) techniques for transparent, interpretable model predictions, enhancing email security and building user trust in AI-powered decisions.</div>
+      <div class="project-tags">
+        <span class="tag">Python</span>
+        <span class="tag">Streamlit</span>
+        <span class="tag">XAI</span>
+        <span class="tag">Machine Learning</span>
+        <span class="tag">Cybersecurity</span>
+      </div>
+    </div>
+    <div class="project-card reveal">
+      <div class="project-num">02</div>
+      <div class="project-title">Amazon Clone Web App</div>
+      <div class="project-desc">A responsive, full-featured Amazon clone built from scratch using HTML, CSS, and JavaScript. Implemented structured product listings, interactive navigation, and an experience that closely simulates a real e-commerce platform with a focus on UX.</div>
+      <div class="project-tags">
+        <span class="tag">HTML</span><span class="tag">CSS</span>
+        <span class="tag">JavaScript</span><span class="tag">Responsive Design</span>
+      </div>
+    </div>
+    <div class="project-card reveal">
+      <div class="project-num">03</div>
+      <div class="project-title">Flipkart Clone Web App</div>
+      <div class="project-desc">A feature-rich Flipkart clone with visually consistent UI components — product cards, banners, and category sections. Deepened expertise in modern web design principles and client-side scripting for real-world commerce UX patterns.</div>
+      <div class="project-tags">
+        <span class="tag">HTML</span><span class="tag">CSS</span>
+        <span class="tag">JavaScript</span><span class="tag">UI/UX</span>
+      </div>
+    </div>
+    <div class="project-card reveal">
+      <div class="project-num">04</div>
+      <div class="project-title">Digital Calculator Application</div>
+      <div class="project-desc">A clean, functional digital calculator built with HTML, CSS, and JavaScript. Implements all core arithmetic operations with efficient logic, event handling, and a polished UI demonstrating functional programming best practices.</div>
+      <div class="project-tags">
+        <span class="tag">HTML</span><span class="tag">CSS</span>
+        <span class="tag">JavaScript</span><span class="tag">Event Handling</span>
+      </div>
+    </div>
+    <div class="project-card reveal">
+      <div class="project-num">05</div>
+      <div class="project-title">AI Resume Analyzer</div>
+      <div class="project-desc">An AI-powered resume analysis application built using Python, Streamlit, and Natural Language Processing (NLP). Analyzes resumes against job descriptions, provides ATS-friendly feedback, highlights missing skills, and offers personalized suggestions to improve resume quality.</div>
+      <div class="project-tags">
+        <span class="tag">Python</span><span class="tag">Streamlit</span>
+        <span class="tag">NLP</span><span class="tag">ATS</span>
+      </div>
+    </div>
+  <div class="project-card reveal">
+      <div class="project-num">06</div>
+      <div class="project-title">Lenscraft photography Application</div>
+      <div class="project-desc">A modern, responsive photography portfolio website showcasing galleries, featured collections, and photographer services. Designed with an elegant user interface, smooth animations, and responsive layouts to deliver an engaging visual experience across all devices.</div>
+      <div class="project-tags">
+        <span class="tag">HTML</span><span class="tag">CSS</span>
+        <span class="tag">JavaScript</span><span class="tag">Responsive Design</span>
+        <span class="tag">UI/UX</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="reveal">
+    <span class="section-eyebrow">Academic Background</span>
+    <h2 class="section-title">Education</h2>
+    <div class="section-divider"></div>
+  </div>
+  <div class="edu-grid">
+    <div class="edu-card reveal">
+      <div class="edu-year">2022 – 2026</div>
+      <div class="edu-degree">B.Tech in Computer Science &amp; Engineering</div>
+      <div class="edu-school">CTIS · Assam Downtown University, Guwahati</div>
+      <div class="edu-grade">🎓 CGPA: 6.57</div>
+    </div>
+    <div class="edu-card reveal">
+      <div class="edu-year">2021 · AHSEC</div>
+      <div class="edu-degree">Higher Secondary (Class XII)</div>
+      <div class="edu-school">Concept Junior College, Nagaon, Assam</div>
+      <div class="edu-grade">📊 84%</div>
+    </div>
+    <div class="edu-card reveal">
+      <div class="edu-year">2019 · SEBA</div>
+      <div class="edu-degree">Secondary School (Class X)</div>
+      <div class="edu-school">Chinani High School, Nagaon, Assam</div>
+      <div class="edu-grade">📊 75%</div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certs">
+  <div class="reveal" style="text-align:center; max-width:600px; margin:0 auto;">
+    <span class="section-eyebrow">Credentials</span>
+    <h2 class="section-title">Certifications</h2>
+    <p class="section-sub" style="margin:0 auto;">18+ certifications from AWS, Google, IBM, Microsoft, Meta &amp; more.</p>
+    <div class="section-divider" style="margin:1rem auto;"></div>
+  </div>
+  <div class="certs-grid">
+    <div class="cert-item reveal"><div class="cert-dot"></div><div class="cert-name">Introduction to IT and AWS Cloud<span class="cert-by">Amazon Web Services</span></div></div>
+    <div class="cert-item reveal"><div class="cert-dot"></div><div class="cert-name">AWS Cloud Practitioner Essentials<span class="cert-by">Amazon Web Services</span></div></div>
+    <div class="cert-item reveal"><div class="cert-dot"></div><div class="cert-name">AWS Cloud Technical Essentials<span class="cert-by">Amazon Web Services</span></div></div>
+    <div class="cert-item reveal"><div class="cert-dot"></div><div class="cert-name">Amazon EC2 Basics<span class="cert-by">Amazon Web Services</span></div></div>
+    <div class="cert-item reveal"><div class="cert-dot"></div><div class="cert-name">Foundations of Cybersecurity<span class="cert-by">Google</span></div></div>
+    <div class="cert-item reveal"><div class="cert-dot"></div><div class="cert-name">Introduction to Git and GitHub<span class="cert-by">Google</span></div></div>
+    <div class="cert-item reveal"><div class="cert-dot"></div><div class="cert-name">Foundations of Digital Marketing &amp; E-commerce<span class="cert-by">Google</span></div></div>
+    <div class="cert-item reveal"><div class="cert-dot"></div><div class="cert-name">Python for Data Science, AI &amp; Development<span class="cert-by">IBM</span></div></div>
+    <div class="cert-item reveal"><div class="cert-dot"></div><div class="cert-name">Introduction to Cloud Computing<span class="cert-by">IBM</span></div></div>
+    <div class="cert-item reveal"><div class="cert-dot"></div><div class="cert-name">Introduction to Networking &amp; Cloud Computing<span class="cert-by">Microsoft</span></div></div>
+    <div class="cert-item reveal"><div class="cert-dot"></div><div class="cert-name">Cyber Security and Privacy<span class="cert-by">Microsoft</span></div></div>
+    <div class="cert-item reveal"><div class="cert-dot"></div><div class="cert-name">Introduction to Microsoft Azure Cloud Services<span class="cert-by">Microsoft</span></div></div>
+    <div class="cert-item reveal"><div class="cert-dot"></div><div class="cert-name">Introduction to Front-End Development<span class="cert-by">Meta</span></div></div>
+    <div class="cert-item reveal"><div class="cert-dot"></div><div class="cert-name">Introduction to Back-End Development<span class="cert-by">Meta</span></div></div>
+    <div class="cert-item reveal"><div class="cert-dot"></div><div class="cert-name">Introduction to Generative AI for Software Dev<span class="cert-by">DeepLearning.AI</span></div></div>
+    <div class="cert-item reveal"><div class="cert-dot"></div><div class="cert-name">Team Software Engineering with AI<span class="cert-by">DeepLearning.AI</span></div></div>
+    <div class="cert-item reveal"><div class="cert-dot"></div><div class="cert-name">AI-Powered Software and System Design<span class="cert-by">DeepLearning.AI</span></div></div>
+    <div class="cert-item reveal"><div class="cert-dot"></div><div class="cert-name">Introduction to Java<span class="cert-by">LearnQuest</span></div></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="reveal">
+    <span class="section-eyebrow">Let's Connect</span>
+    <h2 class="section-title">Get In Touch</h2>
+    <div class="section-divider"></div>
+  </div>
+  <div class="contact-wrapper">
+    <div class="contact-info reveal-left">
+      <p>I'm actively looking for new opportunities. Whether you have a project idea, job opportunity, or just want to say hello — I'd love to hear from you!</p>
+      <div class="contact-links">
+        <a href="mailto:samim27032003@email.com" class="contact-link">
+          <span class="contact-icon">✉️</span>
+          samim27032003@email.com
+        </a>
+        <a href="https://www.linkedin.com/in/samim-sultana-996ba42a1" target="_blank" rel="noopener" class="contact-link">
+          <span class="contact-icon">🔗</span>
+          linkedin.com/in/samim-sultana
+        </a>
+        <a href="tel:8811031388" class="contact-link">
+          <span class="contact-icon">📱</span>
+          +91 8811031388
+        </a>
+        <a href="#" class="contact-link">
+          <span class="contact-icon">📍</span>
+          Nagaon / Guwahati, Assam, India
+        </a>
+      </div>
+    </div>
+    <div class="contact-form reveal-right">
+      <div class="form-group">
+        <label>Your Name</label>
+        <input type="text" id="senderName" placeholder="Jane Doe" />
+      </div>
+      <div class="form-group">
+        <label>Email Address</label>
+        <input type="email" id="senderEmail" placeholder="jane@example.com" />
+      </div>
+      <div class="form-group">
+        <label>Message</label>
+        <textarea id="senderMessage" placeholder="Tell me about your project or opportunity…"></textarea>
+      </div>
+      <button class="form-send" onclick="handleSend()">Send Message →</button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>Designed &amp; built with 💜 by <span>Samim Sultana</span> · Guwahati, Assam, India · 2026</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
